@@ -1,0 +1,283 @@
+/* Remove default spacing and apply box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Basic body styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+    color: #222;
+    padding: 20px;
+}
+
+
+/* Main form container */
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    border-radius: 15px;
+
+    /* Box Model: border + padding + margin */
+    border: 2px solid #1e3a5f;
+    padding: 25px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Header styling */
+header {
+    text-align: center;
+    background: #1e3a5f;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+
+/* Media section */
+.media-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+.media-section h2 {
+    color: #1e3a5f;
+    margin-bottom: 15px;
+}
+
+
+/* College image */
+.college-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #1e3a5f;
+    margin-bottom: 20px;
+}
+
+
+/* Video and audio */
+
+
+
+.media-section h3 {
+    color: #333;
+    margin-top: 10px;
+}
+
+
+/* Form fieldset */
+fieldset {
+    border: 2px solid #4a90e2;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* Fieldset heading */
+legend {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e3a5f;
+    padding: 0 10px;
+}
+
+
+/* Form group */
+.form-group {
+    margin-bottom: 18px;
+}
+
+
+/* Label styling */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+
+/* Input, select and textarea */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+
+    border: 1px solid #bbb;
+    border-radius: 6px;
+
+    font-size: 15px;
+}
+
+
+/* CSS pseudo-class selector */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+
+/* Radio button group */
+.radio-group {
+    display: flex;
+    gap: 25px;
+}
+
+
+.radio-group label {
+    font-weight: normal;
+}
+
+
+/* Checkbox group */
+.checkbox-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.checkbox-group label {
+    font-weight: normal;
+}
+
+
+/* Radio and checkbox width */
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+
+/* Declaration */
+.declaration {
+    background: #f1f5f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+
+.declaration label {
+    font-weight: normal;
+}
+
+
+/* Buttons */
+.button-group {
+    display: flex;
+    gap: 15px;
+}
+
+
+button {
+    flex: 1;
+    padding: 13px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #2563eb;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* Hover pseudo-class */
+button:hover {
+    background: #1d4ed8;
+}
+
+
+/* Reset button */
+.reset-btn {
+    background: #64748b;
+}
+
+
+.reset-btn:hover {
+    background: #475569;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 25px;
+    padding: 15px;
+
+    color: #555;
+    border-top: 1px solid #ddd;
+}
+
+
+/* Responsive Design */
+/* This section works when screen width is 600px or smaller */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+
+    .container {
+        padding: 15px;
+    }
+
+
+    header h1 {
+        font-size: 25px;
+    }
+
+
+    fieldset {
+        padding: 15px;
+    }
+
+
+    .radio-group {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+
+    .checkbox-group {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+
+    .button-group {
+        flex-direction: column;
+    }
+
+}
